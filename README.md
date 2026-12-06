@@ -6,11 +6,11 @@ A minimal repack of [Lucide](https://lucide.dev/) for Astro and Svelte.
 
 ## Packages
 
-| Package          | Description                                 |
-| ---------------- | ------------------------------------------- |
-| `@lucide/astro`  | Native SVG components for Astro             |
-| `@lucide/svelte` | Native Svelte components                    |
-| `@lucide/vite`   | On-demand icon import optimization for Vite |
+| Package                                                                         | Description                                 |
+| ------------------------------------------------------------------------------- | ------------------------------------------- |
+| [`@lucide/astro`](https://git.lance.hk/Lance/-/packages/npm/@lucide%2Fastro/)   | Native SVG components for Astro             |
+| [`@lucide/svelte`](https://git.lance.hk/Lance/-/packages/npm/@lucide%2Fsvelte/) | Native Svelte components                    |
+| [`@lucide/vite`](https://git.lance.hk/Lance/-/packages/npm/@lucide%2Fvite/)     | On-demand icon import optimization for Vite |
 
 ## Design
 
