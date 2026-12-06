@@ -1,0 +1,23 @@
+{
+    "name": "@lucide/astro",
+    "version": "1.88.0",
+    "license": "ISC",
+    "files": [
+        "dist"
+    ],
+    "type": "module",
+    "sideEffects": false,
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        }
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://git.lance.hk/api/packages/Lance/npm/"
+    },
+    "peerDependencies": {
+        "astro": ">=7"
+    }
+}

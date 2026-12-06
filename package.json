@@ -1,0 +1,19 @@
+{
+    "name": "lucide-repack",
+    "private": true,
+    "workspaces": [
+        "packages/*"
+    ],
+    "type": "module",
+    "scripts": {
+        "build": "bun scripts/build.ts",
+        "publish:icons": "bun update --latest lucide-static && bun run build && bun publish --filter '@lucide/*' --access public",
+        "publish:check": "bun update --latest lucide-static && bun run build && bun publish --filter '@lucide/*' --access public --dry-run"
+    },
+    "devDependencies": {
+        "@types/bun": "latest",
+        "@types/node": "^latest",
+        "lucide-static": "1.88.0",
+        "oxfmt": "^0.81.0"
+    }
+}
