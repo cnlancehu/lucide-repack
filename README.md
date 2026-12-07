@@ -124,12 +124,6 @@ export default {
 };
 ```
 
-Individual imports are also supported without the plugin:
-
-```ts
-import ArrowRight from "@lucide/astro/ArrowRight";
-```
-
 ## Building
 
 Bun is required to build this project.
